@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "api-test-1",
+      "description": "A sample API test in a GUI client showing a successful request.",
+      "imageUrl": "https://images.unsplash.com/photo-1608736967942-7b560e6a7249?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcGklMjB0ZXN0fGVufDB8fHx8MTc3MTc2OTQ2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "api test"
+    },
+    {
+      "id": "api-test-2",
+      "description": "Another sample API test showing the JSON response from the chatbot.",
+      "imageUrl": "https://picsum.photos/seed/api-test-2/800/500",
+      "imageHint": "json response"
+    }
+  ]
 }
